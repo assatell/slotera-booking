@@ -330,7 +330,7 @@ if (!function_exists('sltr_license_api_url')) {
     {
         return sltr_slotera_api_endpoint(
             'SLTR_LICENSE_API_URL',
-            'https://api.getslotera.com/wp-json/slotera/v1/license'
+            'https://api.getslotera.com/v1/license'
         );
     }
 }
@@ -369,7 +369,7 @@ if (!function_exists('sltr_update_api_url')) {
     {
         return sltr_slotera_api_endpoint(
             'SLTR_UPDATE_API_URL',
-            'https://api.getslotera.com/wp-json/slotera/v1/update'
+            'https://api.getslotera.com/v1/update'
         );
     }
 }
