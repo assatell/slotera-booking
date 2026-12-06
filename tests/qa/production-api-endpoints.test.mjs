@@ -16,12 +16,12 @@ test('production API endpoints are default and test endpoints require explicit s
 
   assert.match(
     helpers,
-    /https:\/\/api\.getslotera\.com\/wp-json\/slotera\/v1\/license/
+    /https:\/\/api\.getslotera\.com\/v1\/license/
   );
 
   assert.match(
     helpers,
-    /https:\/\/api\.getslotera\.com\/wp-json\/slotera\/v1\/update/
+    /https:\/\/api\.getslotera\.com\/v1\/update/
   );
 
   assert.match(helpers, /SLTR_LICENSE_API_URL/);
