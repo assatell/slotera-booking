@@ -1,11 +1,11 @@
 {
   "schema": "slotera-build-provenance/v4",
-  "version": "1.0.1061",
-  "candidate": "RC67.21",
+  "version": "1.0.1062",
+  "candidate": "RC67.22",
   "channel": "release-candidate",
-  "generated_at_utc": "2026-12-06T04:54:36Z",
+  "generated_at_utc": "2026-12-27T08:07:08Z",
   "timestamp_semantics": "generated_at_utc is the reproducible SOURCE_DATE_EPOCH selected for this build, not a VCS commit time",
-  "release_manifest_sha256": "93bc126d3373381658d022dd27c3bc80f397fe3955421e71f5cbba1f1bb9ee83",
+  "release_manifest_sha256": "a436cb3be3dd6b894c6ac745ce0b017e1e2f330173d73ce3fbf5ddfcf241e4bb",
   "builder": {
     "name": "slotera-release-builder",
     "version": "2.7.0",
@@ -17,14 +17,14 @@
   },
   "vcs": {
     "repository": "https://github.com/assatell/slotera-booking",
-    "expected_tag": "v1.0.1061-rc67.21",
+    "expected_tag": "v1.0.1062-rc67.22",
     "binding": "The clean exact tag and commit are verified at QA/build time; the actual commit is recorded in the detached signed attestation to avoid an in-commit self-reference."
   },
   "source": {
     "type": "git-tag-target",
     "repository": "https://github.com/assatell/slotera-booking",
-    "tag": "v1.0.1061-rc67.21",
-    "release_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672"
+    "tag": "v1.0.1062-rc67.22",
+    "release_tree_sha256": "a0d9e49800bd2155a6e45252da7157f0adafcf01dd0085d3f91f5f103f254f70"
   },
   "lineage": {
     "previous_source": {
@@ -36,17 +36,17 @@
     }
   },
   "build": {
-    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-release.ps1 -OutputPath \"C:\\Slotera\\Releases\\slotera-booking-1.0.1061-rc67.21.zip\" -SigningKeyPath \"C:\\Slotera\\ReleaseSigner\\slotera-release-private.pem\" -NodePath \"node\"",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-release.ps1 -OutputPath \"C:\\Slotera\\Releases\\slotera-booking-1.0.1062-rc67.22.zip\" -SigningKeyPath \"C:\\Slotera\\ReleaseSigner\\slotera-release-private.pem\" -NodePath \"node\"",
     "metadata_command": "node tools/release-metadata.mjs prepare (before the release commit); node tools/release-metadata.mjs verify (on the clean exact tag)",
     "archive_root": "slotera-booking/",
-    "output": "slotera-booking-1.0.1061-rc67.21.zip",
-    "source_date_epoch_utc": "2026-12-06T04:54:36Z"
+    "output": "slotera-booking-1.0.1062-rc67.22.zip",
+    "source_date_epoch_utc": "2026-12-27T08:07:08Z"
   },
   "hashes": {
     "source_artifact_sha256": null,
-    "release_manifest_sha256": "93bc126d3373381658d022dd27c3bc80f397fe3955421e71f5cbba1f1bb9ee83",
-    "pre_version_sync_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672",
-    "release_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672"
+    "release_manifest_sha256": "a436cb3be3dd6b894c6ac745ce0b017e1e2f330173d73ce3fbf5ddfcf241e4bb",
+    "pre_version_sync_tree_sha256": "76baa6c79407a94412a71aedf72938236efb9b559ffeb1587142856b386519f5",
+    "release_tree_sha256": "a0d9e49800bd2155a6e45252da7157f0adafcf01dd0085d3f91f5f103f254f70"
   },
   "transformation_chain": [
     {
@@ -61,23 +61,33 @@
       "order": 2,
       "name": "source-to-release-working-tree",
       "input_tree_sha256": "1c86c9fbf28d014a3b176e80e64918434b0373f1569d0b454e91d732fc341763",
-      "output_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672",
-      "changes_manifest_sha256": "93bc126d3373381658d022dd27c3bc80f397fe3955421e71f5cbba1f1bb9ee83",
-      "latest_change": "1.0.1061 RC67.21: optimize legacy end-date migration for indexed MariaDB range lookup and bounded completion checks",
+      "output_tree_sha256": "76baa6c79407a94412a71aedf72938236efb9b559ffeb1587142856b386519f5",
+      "changes_manifest_sha256": "a436cb3be3dd6b894c6ac745ce0b017e1e2f330173d73ce3fbf5ddfcf241e4bb",
+      "latest_change": "1.0.1062 RC67.22: reject update metadata when monotonic sequence persistence fails and add permanent runtime regression coverage",
       "note": "The complete ordered release change history is bound by release_manifest_sha256; only the latest transformation label is repeated here to avoid duplicating the signed manifest."
     },
     {
       "order": 3,
       "name": "manifest-version-sync",
-      "version": "1.0.1061",
-      "input_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672",
-      "output_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672",
-      "generated_targets": []
+      "version": "1.0.1062",
+      "input_tree_sha256": "76baa6c79407a94412a71aedf72938236efb9b559ffeb1587142856b386519f5",
+      "output_tree_sha256": "a0d9e49800bd2155a6e45252da7157f0adafcf01dd0085d3f91f5f103f254f70",
+      "generated_targets": [
+        "slotera-booking.php:update-uri-bound",
+        "slotera-booking.php:plugin-header",
+        "slotera-booking.php:SLTR_VERSION",
+        "includes/build.php:SLTR_BUILD_VERSION",
+        "includes/build.php:SLTR_BUILD_ID",
+        "package.json:version",
+        "sbom.cdx.json:component-version",
+        "sbom.cdx.json:release-candidate",
+        "README.md:package-version"
+      ]
     },
     {
       "order": 4,
       "name": "release-tree-snapshot",
-      "output_tree_sha256": "fea525a7314214dda3d0c8329000f3b7a0a17f0acfdd2514dde808508fb5d672",
+      "output_tree_sha256": "a0d9e49800bd2155a6e45252da7157f0adafcf01dd0085d3f91f5f103f254f70",
       "file_count": 404
     },
     {
@@ -96,8 +106,8 @@
     {
       "order": 6,
       "name": "archive-packaging",
-      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-release.ps1 -OutputPath \"C:\\Slotera\\Releases\\slotera-booking-1.0.1061-rc67.21.zip\" -SigningKeyPath \"C:\\Slotera\\ReleaseSigner\\slotera-release-private.pem\" -NodePath \"node\"",
-      "output": "slotera-booking-1.0.1061-rc67.21.zip",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-release.ps1 -OutputPath \"C:\\Slotera\\Releases\\slotera-booking-1.0.1062-rc67.22.zip\" -SigningKeyPath \"C:\\Slotera\\ReleaseSigner\\slotera-release-private.pem\" -NodePath \"node\"",
+      "output": "slotera-booking-1.0.1062-rc67.22.zip",
       "signing_policy": {
         "algorithm": "RSA-PSS-SHA256",
         "key_id": "sha256:c3272d14be785233f096bd11ef478a85b12b889bb3e7b7930993c440b1275603",
