@@ -1,3 +1,9 @@
+## 1.0.1062 RC67.22 - Update sequence persistence hardening
+
+- Reject update metadata when the accepted sequence and fingerprint cannot be persisted.
+- Prevent caching or offering updates after a failed persistence operation.
+- Add permanent runtime regression coverage for persistence failure, recovery and replay rejection.
+
 ## 1.0.1061 RC67.21 - Production readiness hardening
 
 - Switch license and signed-update clients to production-safe first-party API endpoints while permitting explicit HTTPS-only getslotera.com test overrides.

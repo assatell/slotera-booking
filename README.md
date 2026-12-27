@@ -1,6 +1,6 @@
 # Slotera Booking
 
-Release candidate package for Slotera Booking v1.0.1061.
+Release candidate package for Slotera Booking v1.0.1062.
 
 ## Requirements
 

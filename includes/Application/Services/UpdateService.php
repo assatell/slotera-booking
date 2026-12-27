@@ -108,7 +108,6 @@ final class UpdateService
         $lastFingerprint = is_string($state['fingerprint'] ?? null) ? $state['fingerprint'] : '';
         if ($sequence < $lastSequence) { return false; }
         if ($sequence === $lastSequence) { return $lastFingerprint !== '' && hash_equals($lastFingerprint, $fingerprint); }
-        update_option(self::ACCEPTANCE_OPTION, ['sequence' => $sequence, 'fingerprint' => $fingerprint], false);
-        return true;
+        return update_option(self::ACCEPTANCE_OPTION, ['sequence' => $sequence, 'fingerprint' => $fingerprint], false);
     }
 }
